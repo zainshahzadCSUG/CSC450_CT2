@@ -1,0 +1,22 @@
+START
+
+DECLARE firstString
+DECLARE secondString
+
+FOR testNumber ← 1 TO 3
+
+    DISPLAY "Test " + testNumber
+
+    DISPLAY "Enter first string: "
+    INPUT firstString
+
+    DISPLAY "Enter second string: "
+    INPUT secondString
+
+    SET combinedString ← firstString + secondString
+
+    DISPLAY "Combined string: " + combinedString
+
+END FOR
+
+END
